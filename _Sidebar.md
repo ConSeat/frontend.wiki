@@ -1,6 +1,7 @@
 # CON:SEAT
 
 [프로젝트 설명](https://github.com/ConSeat/frontend/wiki/%EA%B3%B5%ED%86%B5-%E2%80%90-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EC%84%A4%EB%AA%85)
+[팀 문화 원칙](https://github.com/ConSeat/frontend/wiki/%EA%B3%B5%ED%86%B5-%E2%80%90-%ED%8C%80%EC%9D%98-%EB%AC%B8%ED%99%94-%EC%9B%90%EC%B9%99)
 
 <br>
 
