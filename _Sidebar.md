@@ -11,3 +11,5 @@
 [기술 도입 이유](https://github.com/ConSeat/frontend/wiki/%EA%B0%9C%EB%B0%9C-%E2%80%90-%EB%8F%84%EC%9E%85-%EC%9D%B4%EC%9C%A0)
 
 [깃 전략](https://github.com/ConSeat/frontend/wiki/%EA%B0%9C%EB%B0%9C-%E2%80%90-%EA%B9%83-%EC%A0%84%EB%9E%B5)
+
+[api 추가 방법](https://github.com/ConSeat/frontend/wiki/%EA%B0%9C%EB%B0%9C-%E2%80%90-api-%EC%B6%94%EA%B0%80)
