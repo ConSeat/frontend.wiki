@@ -1,4 +1,4 @@
-## CON:SEAT - See it before you Sit
+### CON:SEAT - See it before you Sit
 
 K-POP 팬들을 위한  콘서트 자리별 시야 확인 서비스
 
