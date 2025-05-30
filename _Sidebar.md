@@ -16,3 +16,5 @@
 
 [좌석 배치도 추가 방법](https://github.com/ConSeat/frontend/wiki/%EA%B0%9C%EB%B0%9C-%E2%80%90-%EC%A2%8C%EC%84%9D-%EB%B0%B0%EC%B9%98%EB%8F%84-%EC%B6%94%EA%B0%80-%EB%B0%A9%EB%B2%95)
 
+[리뷰 페이지 섹션 변경 방법](https://github.com/ConSeat/frontend/wiki/%EA%B0%9C%EB%B0%9C-%E2%80%90-%EB%A6%AC%EB%B7%B0-%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%84%B9%EC%85%98-%EB%B3%80%EA%B2%BD)
+
