@@ -8,3 +8,4 @@
 
 ## 개발
 
+https://github.com/ConSeat/frontend/wiki/%EA%B0%9C%EB%B0%9C-%E2%80%90-%EB%8F%84%EC%9E%85-%EC%9D%B4%EC%9C%A0
