@@ -85,12 +85,12 @@ function makeQueryClient() {
     },
     queryCache: new QueryCache({
       onError: (error) => {
-        alert(error.message); // TODO: 추후 error boundary 또는 toast 처리
+        alert(error.message); // error 처리
       },
     }),
     mutationCache: new MutationCache({
       onError: (error) => {
-        alert(error.message); // TODO: toast 연결
+        alert(error.message); // error 처리
       },
     }),
   });
