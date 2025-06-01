@@ -1,7 +1,7 @@
 ## 🤔 컨벤션을 지켜야 하는 이유
 
 - SSR에서는 Tanstack Query의 useQuery 훅을 사용할 수 없습니다. 대신 prefetch도 제공하고 있어서 먼저 여기서 api를 호출하고 Hydration하여 CSR에서 추가 api 요청없이 사용할 수 있습니다.
-- prefetchQuery는 `{queryKey, queryFn}`를 받아 실행되기 때문에 이를 모아 관리하고 있습니다. key와 fn이 달라지는 휴먼 에러를 방지하기 위함입니다.
+- prefetchQuery는 `{queryKey, queryFn}`를 받아 실행되기 때문에 이를 모아 관리하고 있습니다. key와 fn이 잘못 매칭되는 휴먼 에러를 방지하기 위함입니다.
 
 <br>
 
