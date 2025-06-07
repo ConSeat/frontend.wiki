@@ -14,6 +14,9 @@
 
 **3. `__.api.ts`에는 api 반환, 요청 type과 요청 함수를 작성합니다.**
 
+`api.public`은 access token이 필요 없는 요청, `api.secure`는 access token이 필요한 요청입니다.  
+스웨거에 좌물쇠 여부를 확인하고 작성합니다.
+
 ```ts
 export interface StadiumListResponse {
   totalReviewCount: number;
@@ -22,7 +25,7 @@ export interface StadiumListResponse {
 }
 
 export const getStadiumList = async () => {
-  const { data } = await api.get<StadiumListResponse>({
+  const { data } = await api.public.get<StadiumListResponse>({ // 콘서트장 리스트는 api.public
     endpoint: API_ENDPOINTS.STADIUMS,
     errorMessage: MESSAGES.ERROR.GET_STADIUMS,
   });
