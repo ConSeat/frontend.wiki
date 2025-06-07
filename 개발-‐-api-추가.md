@@ -54,12 +54,13 @@ export const useFetchStadiumList = () => {
 ```
 
 ```ts
-const useMutationMember = () => {
-  const postMemberMutation = useMutation({
-    mutationFn: (data: { body: MemberInfoRequestBody }) => postMemberInfo(data.body),
+const useMutateAuth = () => {
+  const postLoginAndRefreshMutation = useMutation<{ accessToken: string }, Error, void, unknown>({
+    mutationFn: postLoginAndRefresh,
+    meta: { silent: true },
   });
 
-  return { postMemberMutation };
+  return { postLoginAndRefreshMutation };
 };
 ```
 
