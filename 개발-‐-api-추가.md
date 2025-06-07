@@ -44,8 +44,8 @@ export const stadiumQueries = {
 };
 ```
 
-**5. CSR을 위한 useQuery를 작성합니다. 
-`hooks/queries/useFetch___.ts`로 형식입니다. get 요청 외에는 `hooks/mutations/useMutate___.ts`로 작성합니다.**
+**5. CSR을 위한 useQuery를 작성합니다.** 
+`hooks/queries/useFetch___.ts`로 형식입니다. get 요청 외에는 `hooks/mutations/useMutate___.ts`로 작성합니다.
 
 ```ts
 export const useFetchStadiumList = () => {
