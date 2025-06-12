@@ -15,7 +15,7 @@
 
 <br>
 
-## 코드 변경 가이드
+## 개발 가이드
 
 [api 추가 방법](https://github.com/ConSeat/frontend/wiki/%EA%B0%9C%EB%B0%9C-%E2%80%90-api-%EC%B6%94%EA%B0%80-%EB%B0%A9%EB%B2%95)
 
